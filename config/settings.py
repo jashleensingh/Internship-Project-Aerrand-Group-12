@@ -30,6 +30,7 @@ INSTALLED_APPS = [
 MIDDLEWARE = [
     "api_v1.common.middleware.RequestIdMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
+    "django.middleware.csrf.CsrfViewMiddleware",   # sets the csrftoken cookie the browser portal sends back
     "django.contrib.auth.middleware.AuthenticationMiddleware",
 ]
 
